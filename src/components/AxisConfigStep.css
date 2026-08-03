@@ -1,0 +1,149 @@
+.axis-config-step {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.panel-header h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.375rem;
+}
+
+.panel-header p {
+  margin: 0;
+  color: #667085;
+  font-size: 0.9375rem;
+}
+
+.template-panel {
+  background: #fff;
+  border: 1px solid #e8ecf4;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+
+.template-panel h3 {
+  margin: 0 0 0.75rem;
+  font-size: 0.9375rem;
+  color: #4a5568;
+}
+
+.template-panel__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.template-panel__row:last-child {
+  margin-bottom: 0;
+}
+
+.template-panel input,
+.template-panel select {
+  flex: 1;
+  min-width: 160px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d5dbe8;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.axis-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.axis-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background: #fff;
+  border: 1px solid #e8ecf4;
+  border-radius: 10px;
+}
+
+.axis-row__drag {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: #f0f3fa;
+  border-radius: 8px;
+  color: #8892a6;
+  font-size: 1rem;
+  touch-action: none;
+}
+
+.axis-row__drag:hover {
+  background: #e4e9f4;
+  color: #4f6ef7;
+}
+
+.axis-row__field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.axis-row__field--narrow {
+  flex: 0 0 88px;
+}
+
+.axis-row__field span {
+  font-size: 0.75rem;
+  color: #8892a6;
+  font-weight: 500;
+}
+
+.axis-row__field input {
+  padding: 0.5rem 0.625rem;
+  border: 1px solid #d5dbe8;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.axis-row__remove {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  color: #c0392b;
+  border-radius: 8px;
+  font-size: 0.875rem;
+}
+
+.axis-row__remove:hover:not(:disabled) {
+  background: #fdecea;
+}
+
+.axis-row__remove:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.axis-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.error-msg {
+  margin: 0;
+  color: #c0392b;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 720px) {
+  .axis-row {
+    flex-wrap: wrap;
+  }
+
+  .axis-row__field--narrow {
+    flex: 1 1 calc(33% - 0.5rem);
+  }
+}

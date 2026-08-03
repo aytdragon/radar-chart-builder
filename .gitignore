@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+
+# python_app
+python_app/.venv
+python_app/__pycache__
+python_app/templates.json

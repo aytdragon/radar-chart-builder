@@ -1,0 +1,58 @@
+.radar-chart-step__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.radar-chart-step__actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.chart-container {
+  background: #fff;
+  border: 1px solid #e8ecf4;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.axis-legend {
+  background: #fff;
+  border: 1px solid #e8ecf4;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+
+.axis-legend h3 {
+  margin: 0 0 0.75rem;
+  font-size: 0.9375rem;
+  color: #4a5568;
+}
+
+.axis-legend__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.5rem;
+}
+
+.axis-legend__item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0.5rem 0.75rem;
+  background: #f8faff;
+  border-radius: 8px;
+}
+
+.axis-legend__name {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.axis-legend__range {
+  font-size: 0.8125rem;
+  color: #667085;
+}

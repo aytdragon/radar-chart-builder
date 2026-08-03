@@ -1,0 +1,89 @@
+.step-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 1.5rem 1rem;
+  background: #fff;
+  border-bottom: 1px solid #e8ecf4;
+}
+
+.step-indicator__item {
+  display: flex;
+  align-items: center;
+}
+
+.step-indicator__line {
+  width: 48px;
+  height: 2px;
+  background: #dde3ef;
+  margin: 0 4px;
+}
+
+.step-indicator__line--active {
+  background: #4f6ef7;
+}
+
+.step-indicator__btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  color: #8892a6;
+  transition: color 0.15s, background 0.15s;
+}
+
+.step-indicator__btn:hover {
+  background: #f0f3fa;
+  color: #4f6ef7;
+}
+
+.step-indicator__btn--active {
+  color: #4f6ef7;
+}
+
+.step-indicator__btn--done {
+  color: #3ba272;
+}
+
+.step-indicator__num {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eef1f8;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.step-indicator__btn--active .step-indicator__num {
+  background: #4f6ef7;
+  color: #fff;
+}
+
+.step-indicator__btn--done .step-indicator__num {
+  background: #e8f7ef;
+  color: #3ba272;
+}
+
+.step-indicator__label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .step-indicator__line {
+    width: 24px;
+  }
+
+  .step-indicator__label {
+    font-size: 0.75rem;
+  }
+}

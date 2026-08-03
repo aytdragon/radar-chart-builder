@@ -1,0 +1,103 @@
+.data-input-step .panel-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.dataset-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.dataset-card {
+  background: #fff;
+  border: 1px solid #e8ecf4;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.dataset-card__header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: #f8faff;
+  border-bottom: 1px solid #e8ecf4;
+}
+
+.dataset-card__color {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dataset-card__name {
+  flex: 1;
+  min-width: 0;
+  padding: 0.375rem 0.5rem;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-weight: 600;
+  background: transparent;
+}
+
+.dataset-card__name:focus {
+  border-color: #4f6ef7;
+  background: #fff;
+  outline: none;
+}
+
+.dataset-card__color-picker {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.dataset-card__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding: 1rem;
+}
+
+.data-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.data-field__label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #4a5568;
+}
+
+.data-field__label small {
+  font-weight: 400;
+  color: #8892a6;
+  margin-left: 4px;
+}
+
+.data-field input {
+  padding: 0.5rem 0.625rem;
+  border: 1px solid #d5dbe8;
+  border-radius: 8px;
+}
+
+.data-field--warn input {
+  border-color: #f0ad4e;
+  background: #fffbf0;
+}
+
+.warn-msg {
+  margin: 0;
+  color: #b7791f;
+  font-size: 0.875rem;
+}
